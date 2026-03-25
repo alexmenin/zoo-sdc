@@ -1,0 +1,32 @@
+﻿name: zoo_sdc
+description: Sistema de gestao operacional Zoo S.D.C
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  dio: ^5.4.0
+  go_router: ^13.2.0
+  provider: ^6.1.0
+  flutter_secure_storage: ^9.0.0
+  google_sign_in: ^6.2.0
+  sign_in_with_apple: ^5.0.0
+  intl: ^0.18.1
+  image_picker: ^1.0.7
+  file_picker: ^6.1.1
+  json_annotation: ^4.8.1
+  cached_network_image: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
